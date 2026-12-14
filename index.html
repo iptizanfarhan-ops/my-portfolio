@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff0f6;
+            color: #4a2040;
+        }
+
+        header {
+            background: linear-gradient(135deg, #e879b5, #a78bfa);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        nav {
+            background: white;
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 2px 10px #ddd;
+        }
+
+        nav a {
+            color: #b83280;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 35px 8%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #c02678;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px #e5b6d4;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #bd3685;
+            padding: 12px;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+            line-height: 1.5;
+        }
+
+        .about {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            line-height: 1.8;
+            margin-top: 30px;
+        }
+
+        button {
+            background: #d946a0;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #9333a5;
+        }
+
+        footer {
+            background: #a85591;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Favorite Things ♡</h1>
+        <p>A little world of everything I love!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#about">About Me</a>
+    </nav>
+
+    <section class="container" id="home">
+        <h2>Welcome To My World 🌸</h2>
+        <p style="text-align:center;">
+            These are some of the beautiful things that make me happy.
+        </p>
+    </section>
+
+    <section class="container" id="favorites">
+        <h2>Things I Love 💗</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500" alt="Flowers">
+                <h3>Flowers 🌷</h3>
+                <p>I love beautiful flowers and their lovely colors.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Laptop">
+                <h3>Technology 💻</h3>
+                <p>I enjoy learning coding and discovering technology.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500" alt="Perfume">
+                <h3>Perfumes 🌹</h3>
+                <p>I love lovely fragrances and beautiful perfume designs.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=500" alt="Cat">
+                <h3>Cats 🐱</h3>
+                <p>Cats are adorable and make me happy.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=500" alt="Photography">
+                <h3>Photography 📸</h3>
+                <p>I love capturing beautiful moments and memories.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500" alt="Creativity">
+                <h3>Graphic Design 🎨</h3>
+                <p>I enjoy creativity, designing and making beautiful things.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="about">
+        <h2>About Me 💕</h2>
+
+        <div class="about">
+            <p>
+                I am a creative person who loves beauty,
+                technology, flowers, photography and design.
+                I enjoy learning new things and expressing
+                my creativity.
+            </p>
+
+            <button onclick="showMessage()">
+                Click Me ♡
+            </button>
+
+            <p id="message"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with IBTISAAM♡| My Favorite Things</p>
+        <p>© 2026 My Personal Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "Stay creative, stay beautiful and keep dreaming! 💗";
+        }
+    </script>
+</body>
+</html>
